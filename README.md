@@ -6,7 +6,7 @@ Kelas: RA
 Tema: Koleksi Tanaman Hias
 Deployment: https://amelinda124140038-art.github.io/uts-paw/
 
-![Tangkapan layar beranda](docs/beranda.png)
+![Tangkapan layar beranda](image-1.png)
 
 ## Fitur
 
